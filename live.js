@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://x7qb.shop/3/rd.php?url=/f/CxdIj8RV5p");
+  window.location.replace("https://smotrim-filmix.xyz/Pchela-2027-K6yt");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
